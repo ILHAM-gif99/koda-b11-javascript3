@@ -14,7 +14,7 @@ E@{ shape: diam, label: Suhu === "reaumur"}
 TE@{ shape: lean-l, label: rumus.reaumur + " " + "reaumur"}
 F@{ shape: diam, label: Suhu === "fahrenheit"}
 TF@{ shape: lean-l, label: rumus.fahrenheit + " " + "fahrenheit"}
-G@{ shape: diam, label: "Suhu tidak ada"}
+G@{ shape: lean-l, label: "Suhu tidak ada"}
 H@{ shape: dbl-circ, label: "Selesai"}
 
 A-->B-->C-->D
