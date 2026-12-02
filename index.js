@@ -1,9 +1,10 @@
 let celcius = 1;
-let kelvin = celcius + 273.15;
-console.log(kelvin + " " + "kelvin");
+const suhu = {
+    kelvin: celcius + 273.15,
+    fahreinheit: (celcius * 9/5) + 32,
+    reaumur: celcius * 4/5
+}
 
-let fahreinheit = (celcius * 9/5) + 32;
-console.log(fahreinheit + " " + "Fahreinheit");
-
-let reaumur = celcius * 4/5;
-console.log(reaumur + " " + "Reaumur");
+console.log(suhu.kelvin + " " + "kelvin");
+console.log(suhu.fahreinheit + " " + "Fahreinheit");
+console.log(suhu.reaumur + " " + "Reaumur");
