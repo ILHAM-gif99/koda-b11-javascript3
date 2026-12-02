@@ -6,21 +6,26 @@
 flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
-B@{ shape: lean-l, label: "celcius"}
-C@{ shape: rect, label: "kelvin = celcius + 273.15"}
-D@{ shape: rect, label: "fahrenheit = (celcius * 9/5) + 32"}
-E@{ shape: rect, label: "reaumur = celcius * 4/5"}
-F@{ shape: lean-l, label: "kelvin"}
-G@{ shape: lean-l, label: "fahrenheit"}
-H@{ shape: lean-l, label: "reaumur"}
-I@{ shape: dbl-circ, label: "Selesai"}
+B@{ shape: lean-l, label: "Angka"}
+C@{ shape: lean-l, label: "Suhu"}
+D@{ shape: diam, label: Suhu === "kelvin"}
+TD@{ shape: lean-l, label: rumus.kelvin + " " + "kelvin"}
+E@{ shape: diam, label: Suhu === "reaumur"}
+TE@{ shape: lean-l, label: rumus.reaumur + " " + "reaumur"}
+F@{ shape: diam, label: Suhu === "fahrenheit"}
+TF@{ shape: lean-l, label: rumus.fahrenheit + " " + "fahrenheit"}
+G@{ shape: diam, label:"Suhu tidak ada"}
+H@{ shape: dbl-circ, label: "Selesai"}
 
-A-->B
-B-->C
-C-->D
-D-->E
-E-->F
-F-->G
+A-->B-->C-->D
+D--TRUE-->TD
+D--FALSE-->E
+E--TRUE-->TE
+E--FALSE-->F
+F--TRUE-->TF
+F--FALSE-->G
 G-->H
-H-->I
+TD-->H
+TE-->H
+TF-->H
 ```
